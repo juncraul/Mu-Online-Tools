@@ -1,0 +1,49 @@
+[
+  {
+    "Name": "Chaos Weapon",
+    "Reagents": [
+      {
+        "ItemName": "Weapon",
+        "MinimumLevel": 4,
+        "MinimumOption": 4,
+        "Quantity": 1,
+        "IsOptional": false
+      },
+      {
+        "ItemName": "Jewel of Chaos",
+        "Quantity": 1,
+        "IsOptional": false
+      }
+    ],
+    "PossibleOutcomes": [ "Chaos Dragon Axe", "Chaos Nature Bow", "Chaos Lightning Staff" ],
+    "BaseSuccessRate": 50.0,
+    "ZenCostFormula": "SuccessRate * 10000"
+  },
+  {
+    "Name": "Lower Magic Stone",
+    "Reagents": [
+      {
+        "ItemName": "Weapon or Armor (Normal)",
+        "MinimumLevel": 6,
+        "MinimumOption": 4,
+        "Quantity": 1,
+        "IsOptional": false
+      }
+    ],
+    "PossibleOutcomes": [ "Lower Magic Stone" ],
+    "BaseSuccessRate": 100.0,
+    "ZenCostFormula": "Fixed 10000"
+  },
+  {
+    "Name": "Wings Level 1",
+    "Reagents": [
+      {
+        "ItemName": "Chaos Weapon",
+        "Quantity": 1
+      }
+    ],
+    "PossibleOutcomes": [ "Wings of Elf", "Wings of Heaven", "Wings of Satan" ],
+    "BaseSuccessRate": 45.0,
+    "ZenCostFormula": "SuccessRate * 10000"
+  }
+]
